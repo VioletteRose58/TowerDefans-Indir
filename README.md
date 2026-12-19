@@ -4,7 +4,9 @@ Kurmalı ortaçağ kule savunma oyunu (geliştirme sürümü). Bu depoda yalnız
 
 ## İndir
 
-**[Son sürümü indir](../../releases/latest)** sayfasından `TowerDefans_...zip` dosyasını indir.
+**Yeni sürüm hazırlanıyor.** Şu an indirilecek sürüm yok; hazır olunca [sürümler sayfasında](../../releases) `TowerDefans_...zip` olarak yer alacak.
+
+Kurulum:
 
 1. Zip'i bir klasöre **çıkar** (zipin içinden açma; Windows geçici klasöre açar ve kapanınca siler).
 2. `TowerDefans.exe` dosyasını aç. Windows "bilinmeyen uygulama" uyarısı verirse **Ek bilgi → Yine de çalıştır** de.
@@ -12,8 +14,7 @@ Kurmalı ortaçağ kule savunma oyunu (geliştirme sürümü). Bu depoda yalnız
 
 ## İki kişilik oyun (Co-op / Versus)
 
-- **Steam ile:** Steam açık ve giriş yapılmış olsun. Oyun → 2 Oyuncu → bir kişi "Co-op Kur" ya da "Versus Kur" der ve arkadaşını davet eder; öbürü daveti kabul eder. (Şimdilik Steam'de deneme uygulaması "Spacewar" olarak görünür.)
-- **Adresle:** Levhaların altındaki düğmeyle "Bağlantı: Adres (IP)" seçilir; kuranın adresi yazılıp Katıl denir (port 7777).
+İki kişilik oyun yalnız Steam ile oynanır. Steam açık ve giriş yapılmış olsun. Oyun → 2 Oyuncu → bir kişi "Co-op Kur" ya da "Versus Kur" der ve arkadaşını davet eder; öbürü daveti kabul eder. (Şimdilik Steam'de deneme uygulaması "Spacewar" olarak görünür.)
 
 ## Sorun olursa
 
